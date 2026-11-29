@@ -3,7 +3,7 @@
 
 **Computational Social Science | NaUKMA | 2026**
 
-**Project status:** Ongoing — final research report and model validation in progress.
+**Project status:** Ongoing : final research report and model validation in progress.
 
 ## Research Overview
 
@@ -29,14 +29,14 @@ The research combines large-scale exploratory data analysis, natural language pr
 
 The team used Databricks and Apache Spark for large-scale data preparation, following a Medallion Architecture:
 
-- Bronze layer — original source data.
-- Silver layer — cleaned and validated analytical data.
+- Bronze layer - original source data.
+- Silver layer - cleaned and validated analytical data.
 
 Data preparation included duplicate detection, identifier validation, text availability checks, and conversion from CSV to Parquet.
 
 ## Exploratory Data Analysis
 
-### Part I — Audience Behaviour and Activity
+### Part I  Audience Behaviour and Activity
 
 - Temporal activity patterns and discussion volume
 - Active users and commenting intensity
@@ -47,7 +47,7 @@ Data preparation included duplicate detection, identifier validation, text avail
 - Shared information sources
 - Comment length distributions
 
-### Part II — Content and Discourse
+### Part II  Content and Discourse
 
 - War-related discussion prevalence
 - Thematic distribution across communities
